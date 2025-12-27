@@ -1,0 +1,5 @@
+{
+  "name": "Game GenForge",
+  "description": "An AI-powered lab that generates creative web game concepts, crafts complete standalone HTML/JS game code, and exports directly to GitHub.",
+  "requestFramePermissions": []
+}
